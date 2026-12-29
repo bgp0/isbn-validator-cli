@@ -1,0 +1,1 @@
+{"bin":{"isbn-validator":"index.js"},"description":"Validate ISBN-10 and ISBN-13, compute check digits and convert ISBN-10 to ISBN-13. Zero dependencies.","engines":{"node":">=18"},"license":"MIT","main":"index.js","name":"isbn-validator-cli","scripts":{"test":"node --test"},"version":"1.0.0"}
